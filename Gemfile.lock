@@ -290,7 +290,7 @@ GEM
       nio4r (~> 2.0)
     raabro (1.4.0)
     racc (1.6.0)
-    rack (2.2.25)
+    rack (2.2.26)
     rack-protection (2.2.0)
       rack
     rack-session (1.0.2)
