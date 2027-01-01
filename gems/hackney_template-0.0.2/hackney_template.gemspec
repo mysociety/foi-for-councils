@@ -25,7 +25,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rspec', '3.13.2'
   spec.add_development_dependency 'rspec-html-matchers', '0.10.0'
   spec.add_development_dependency 'mustache', '1.1.3'
-  spec.add_development_dependency 'nokogiri', '1.6.6.2'
+  spec.add_development_dependency 'nokogiri', '1.20.0'
   spec.add_development_dependency 'octokit', '10.0.0'
   spec.add_development_dependency 'pry'
 end
