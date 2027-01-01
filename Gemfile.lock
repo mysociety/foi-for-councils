@@ -159,7 +159,8 @@ GEM
       railties (>= 3.1.0)
       sass (>= 3.2.0)
     hashery (2.1.2)
-    hashie (5.0.0)
+    hashie (6.1.0)
+      logger
     http-accept (1.7.0)
     http-cookie (1.0.3)
       domain_name (~> 0.5)
@@ -251,7 +252,7 @@ GEM
       rack (>= 1.2, < 4)
       snaky_hash (~> 2.0, >= 2.0.9)
       version_gem (~> 1.1, >= 1.1.17)
-    omniauth (2.4.2)
+    omniauth (2.4.3)
       hashie (>= 3.5.2)
       logger
       rack (>= 2.2.8)
@@ -290,9 +291,10 @@ GEM
       nio4r (~> 2.0)
     raabro (1.4.0)
     racc (1.6.0)
-    rack (2.2.25)
-    rack-protection (2.2.0)
-      rack
+    rack (2.2.26)
+    rack-protection (3.2.0)
+      base64 (>= 0.1.0)
+      rack (~> 2.2, >= 2.2.4)
     rack-session (1.0.2)
       rack (< 3)
     rack-test (1.1.0)
@@ -437,9 +439,9 @@ GEM
     sidekiq-scheduler (6.0.2)
       rufus-scheduler (~> 3.2)
       sidekiq (>= 7.3, < 9)
-    snaky_hash (2.0.9)
-      hashie (>= 0.1.0, < 6)
-      version_gem (~> 1.1, >= 1.1.16)
+    snaky_hash (2.0.11)
+      hashie (>= 0.1.0, < 7)
+      version_gem (~> 1.1, >= 1.1.18)
     sprockets (4.4.1)
       concurrent-ruby (~> 1.1)
       logger
@@ -469,7 +471,7 @@ GEM
     unicode-emoji (4.3.0)
     uri (1.1.2)
     useragent (0.16.11)
-    version_gem (1.1.17)
+    version_gem (1.1.19)
     web-console (4.3.0)
       actionview (>= 8.0.0)
       bindex (>= 0.4.0)
@@ -509,7 +511,7 @@ DEPENDENCIES
   net-imap
   net-pop
   net-smtp
-  omniauth (~> 2.4.2)
+  omniauth (~> 2.4.3)
   omniauth-google-oauth2
   omniauth-rails_csrf_protection
   pg (>= 0.18, < 2.0)
