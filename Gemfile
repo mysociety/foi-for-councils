@@ -62,7 +62,7 @@ group :development, :test do
   gem 'factory_bot_rails', '~> 6.2'
   # Use Puma as the app server, also for JavaScript system specs
   gem 'puma', '~> 8.1'
-  gem 'rspec-rails', '~> 8.0'
+  gem 'rspec-rails', '~> 8.1'
   gem 'rubocop', require: false
   gem 'rubocop-performance', require: false
   gem 'rubocop-rails', require: false
